@@ -11,3 +11,6 @@ In the following tutorial, I will provide steps for processing low coverage whol
 3. After removing the adapters, we map the reads to the reference genome using bwa with options: bwa mem -M -t 1. We pipe the sam file produced by bwa to samtools to create a bam file. Multiple bam files are created: the bam file ending in PE_bam contains reads with paired mates; ME_bam contains those with only single reads. Those ending in MEt_bam are discarded and are not used downstream.  
 
 ##### I have combined the adapter removal steps and bwa mapping steps as one script [here](https://github.com/a-kwakye/Bioinformatic_processing_low_coverage_whole_genome/blob/main/TN5_library_adapter_removal_mapping_MP.py)
+
+
+# 
