@@ -1,5 +1,3 @@
-# Bioinformatic processing of low coverage whole genomes
-
 In the following tutorial, I will provide steps for processing low coverage whole genomes using reads prepared by TN5 transposase based library construction. The expected coverage for the samples processed in this tutorial is 1X. The pipeline is used by the Veeramah Lab at Stony Brook University for some of the work on threespine stickleback, but it can easily be adapted to any study system. Most of the pipeline follow GATK best practices, and can therefore be used for high coverage genomes as well. The Veeramah Lab has another tutorial on processing poolseq whole genomes, also based on GATK best practices and can be found [here](https://jabryan-sb.github.io/SticklebackWGS/).  
 
 # Adapter removal and mapping of reads 
