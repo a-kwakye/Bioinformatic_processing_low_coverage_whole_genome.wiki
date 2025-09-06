@@ -29,5 +29,7 @@ In the following tutorial, I will provide steps for processing low coverage whol
 # Base Quality Score Recalibration (BQSR)
 One of the crucial steps in the pipeline is BQSR. Due to the low coverage nature of the sequences, we utilize approximate genotype likelihoods  in most of the analyses we do using this data. You can read more about BQSR [here](https://gatk.broadinstitute.org/hc/en-us/articles/360035890531-Base-Quality-Score-Recalibration-BQSR)
 
+The BQSR steps 
+
 
 
