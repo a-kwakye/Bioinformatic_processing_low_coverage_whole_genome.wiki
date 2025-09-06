@@ -13,4 +13,15 @@ In the following tutorial, I will provide steps for processing low coverage whol
 ##### I have combined the adapter removal steps and bwa mapping steps as one script [here](https://github.com/a-kwakye/Bioinformatic_processing_low_coverage_whole_genome/blob/main/TN5_library_adapter_removal_mapping_MP.py)
 
 
-# 
+# Processing bams 
+1. The next step is to add readgroups to the bams using picard AddOrReplaceReadGroups command. 
+
+2. Then we mark duplicates using picard MarkDuplicates. Note that we do not receive these duplicates by setting the option REMOVE_DUPLICATES=FALSE
+
+#####  We perform the above processing for PE_bams and ME_bams separately 
+
+3. We then merge them together using samtools merge.
+
+4. We use samtools flagstats to output the mapping and processing statistics
+
+
