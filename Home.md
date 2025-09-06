@@ -1,4 +1,4 @@
-# Bioinformatic_processing of low coverage whole genomes
+# Bioinformatic processing of low coverage whole genomes
 
 In the following tutorial, I will provide steps for processing low coverage whole genomes using reads prepared by TN5 transposase based library construction. The expected coverage for the samples processed in this tutorial is 1X. The pipeline is used by the Veeramah Lab at Stony Brook University for some of the work on threespine stickleback, but it can easily be adapted to any study system. Most of the pipeline follow GATK best practices, and can therefore be used for high coverage genomes as well. The Veeramah Lab has another tutorial on processing poolseq whole genomes, also based on GATK best practices and can be found [here](https://jabryan-sb.github.io/SticklebackWGS/).  
 
@@ -29,7 +29,12 @@ In the following tutorial, I will provide steps for processing low coverage whol
 # Base Quality Score Recalibration (BQSR)
 One of the crucial steps in the pipeline is BQSR. Due to the low coverage nature of the sequences, we utilize approximate genotype likelihoods  in most of the analyses we do using this data. You can read more about BQSR [here](https://gatk.broadinstitute.org/hc/en-us/articles/360035890531-Base-Quality-Score-Recalibration-BQSR)
 
-The BQSR steps 
+The BQSR step requires known variable sites. We use a set of known sites previously identified in Roberts Kingman et. al 2021, and if you are working on Stony Brook's seawulf, the absolute path at the beginning of the BQSR script attached [here](https://github.com/a-kwakye/Bioinformatic_processing_low_coverage_whole_genome/blob/main/TN5_BQSR.py) should work fine, as it directs to the Veeramah Lab shared space. After the BQSR steps, there's an R script to plot the stats, such as quality scores before and after the recalibration, which can be found [here](https://github.com/a-kwakye/Bioinformatic_processing_low_coverage_whole_genome/blob/main/BQSR.R). [Here](https://github.com/a-kwakye/Bioinformatic_processing_low_coverage_whole_genome/blob/main/TN5_bqsr.sb) is a template of the slurm job. 
+
+After recalibration, sort and index the resulting bam file and it will be ready for conducting your analyses. 
+
+
+
 
 
 
